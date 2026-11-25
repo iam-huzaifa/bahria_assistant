@@ -174,15 +174,6 @@ h1, h2, h3 {
     color: #354B35;
 }
 
-/* Hide Streamlit menu and footer */
-#MainMenu {
-    visibility: hidden;
-}
-
-footer {
-    visibility: hidden;
-}
-
 </style>
 """, unsafe_allow_html=True)
 
