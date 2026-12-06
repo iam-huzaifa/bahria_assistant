@@ -33,6 +33,13 @@ GOOGLE_API_KEY = _get_secret("GOOGLE_API_KEY")
 if not GOOGLE_API_KEY:
     raise ValueError("GOOGLE_API_KEY is missing - set it in .env locally or in Streamlit Secrets on Streamlit Cloud")
 
+
+GROQ_API_KEY = _get_secret("GROQ_API_KEY")
+if not GROQ_API_KEY:
+    raise ValueError("GROQ_API_KEY is missing - set it in .env locally or in Streamlit Secrets on Streamlit Cloud")
+
+
+
 SUPABASE_URL = _get_secret("SUPABASE_URL")
 SUPABASE_SERVICE_ROLE_KEY = _get_secret("SUPABASE_SERVICE_ROLE_KEY")
 
