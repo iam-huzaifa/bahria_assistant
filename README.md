@@ -58,14 +58,14 @@ Unlike traditional chatbots that rely only on pre-defined questions and answers,
 |---|---|
 | Programming Language | Python |
 | Frontend | Streamlit |
-| Large Language Model (LLM) | Google Gemini API |
+| Large Language Model (LLM) | Open ai 20b model |
 | AI Development Framework | LangChain |
 | AI Architecture | Retrieval-Augmented Generation (RAG) |
-| Knowledge Sources | PDF Handbooks, PDF Timetables, Excel Elective Lists |
+| Knowledge Sources | PDF Handbooks, Excel Elective Lists |
 | Document Processing | LangChain Document Loaders |
 | Text Processing | Recursive Text Splitting / Chunking |
 | Information Retrieval | Vector-Based Semantic Search |
-| Vector Database | FAISS or ChromaDB |
+| Vector Database | pgVector |
 | Embedding Model | Google Generative AI Embeddings |
 
 *The vector database, embedding model, and document-processing components can be finalized according to the project's implementation.*
@@ -98,7 +98,7 @@ The retrieval component searches the vector database to identify the most releva
 
 **6. Response Generation**
 
-The retrieved information is passed to Google Gemini through LangChain as contextual input. Gemini analyzes the question and retrieved content to generate a relevant, conversational response.
+The retrieved information is passed to open ai model through LangChain as contextual input. Model analyzes the question and retrieved content to generate a relevant, conversational response.
 
 **7. Response Display**
 
